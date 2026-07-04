@@ -1,0 +1,1117 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janjan F. Dayta | IT & Data Management Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght=300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="stylesheet" href="./css/style.css">
+   
+
+
+  <body>
+  
+<button id="homeDockBtn">
+    <i class="fas fa-compass"></i>
+    <span> Home</span>
+</button>
+
+    
+<div id="restaurantModal" class="project-modal">
+
+    <div class="project-modal-content">
+
+        <button class="close-project"
+                onclick="closeRestaurantProject()">
+            <i class="fas fa-times"></i>
+        </button>
+
+        <!-- HEADER -->
+
+        <div class="project-header">
+
+            <img src="src/assets/images_kitchenonelogo.jpg"
+                 class="project-logo">
+
+            <h1>KITCHEN ONE BULAN</h1>
+
+            <p>
+                A Restaurant Management Application with AI-Based Recommendation
+            </p>
+
+            
+
+        </div>
+
+       
+<!-- GALLERY -->
+
+<div class="gallery-wrapper">
+
+    <div class="macbook-frame">
+
+        <div class="macbook-topbar">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <button class="gallery-btn prev"
+                onclick="changeSlide(-1)">
+            ❮
+        </button>
+
+        <img id="mainGalleryImage"
+             src="src/assets/images_resto1.jpg"
+             class="main-gallery">
+
+        <button class="gallery-btn next"
+                onclick="changeSlide(1)">
+            ❯
+        </button>
+
+    </div>
+
+</div>
+        
+
+       <div class="gallery-dots">
+
+    <span class="dot active-dot" onclick="selectSlide(0)"></span>
+    <span class="dot" onclick="selectSlide(1)"></span>
+    <span class="dot" onclick="selectSlide(2)"></span>
+    <span class="dot" onclick="selectSlide(3)"></span>
+    <span class="dot" onclick="selectSlide(4)"></span>
+    <span class="dot" onclick="selectSlide(5)"></span>
+
+</div>
+
+        <!-- DETAILS -->
+
+        <div class="project-grid">
+
+            <div class="project-card">
+
+                <h3>
+                    <i class="fas fa-file-alt"></i>
+                    About the Project
+                </h3>
+
+               <p class="project-desc">
+                    The food service provider, Kitchen One Bulan, suffered from operational inefficiencies due to reliance on manual processes for order handling, delivery tracking, and inventory management, leading to delays and reduced customer satisfaction. 
+                    This study addressed this challenge by developing and implementing a mobile-first "Restaurant Management Application with AI-Based Recommendation" to digitize and streamline operations. The comprehensive system integrates core modules for ordering, real-time tracking, inventory, and product management, secured by Role-Based Access Control (RBAC) for customers, admins, and delivery staff. A key feature is the rule-based AI recommendation engine that suggests food items based on purchase history and popularity, aiming to enhance sales. Developed using the Rapid Application Development (RAD) methodology with React Native/Expo and Supabase, the application was successfully evaluated using the USE Questionnaire. It achieved an overall Weighted Mean of 4.82 out of 5.00 "Highly Satisfied", confirming its effectiveness as a robust, user-friendly digital platform for streamlining essential restaurant operations, setting a model for similar local food businesses.
+                </p>
+
+            </div>
+
+            <div class="side-info">
+
+                <div class="project-card">
+
+                    <h3>
+                        <i class="fas fa-user"></i>
+                        Target Client
+                    </h3>
+
+                    <p>Kitchen One Bulan</p>
+
+                </div>
+
+                <div class="project-card">
+
+                    <h3>
+                        <i class="fas fa-code"></i>
+                        Technologies Used
+                    </h3>
+
+                   <div class="tool-badges">
+
+    <span class="tech-pill ts">
+        <i class="devicon-typescript-plain"></i>
+        TypeScript
+    </span>
+
+    <span class="tech-pill js">
+        <i class="fab fa-js"></i>
+        JavaScript
+    </span>
+
+    <span class="tech-pill css">
+        <i class="fab fa-css3-alt"></i>
+        CSS
+    </span>
+
+    <span class="tech-pill supabase">
+        <i class="fas fa-database"></i>
+        Supabase
+    </span>
+
+    <span class="tech-pill postgres">
+        <i class="fas fa-server"></i>
+        PostgreSQL
+    </span>
+
+    <span class="tech-pill react">
+        <i class="fab fa-react"></i>
+        React Native
+    </span>
+
+    <span class="tech-pill expo">
+        <i class="fas fa-mobile-alt"></i>
+        Expo
+    </span>
+
+</div>
+                </div>
+
+                <div class="project-card">
+
+                    <h3>
+                        <i class="fas fa-user-tie"></i>
+                        My Role
+                    </h3>
+
+                    <ul>
+                        <li>Technical Writer</li>
+                        <li>Project Documentation Specialist</li>
+                        <li>System Analysis Support</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<section id="heroIntro">
+
+    <div class="hero-left">
+
+        <span class="hero-greeting">Hello, I'm</span>
+
+        <h1>
+            JANJAN<br>
+            DAYTA
+        </h1>
+
+        <h3 id="heroTyping"></h3>
+
+        <p>
+            Explore my personal portfolio featuring web projects,
+    technical achievements, certifications, and experiences
+    that reflect my growth in technology and digital innovation.
+        </p>
+
+        <button id="enterPortfolio">
+            VIEW PORTFOLIO
+            <i class="fas fa-arrow-right"></i>
+        </button>
+
+    </div>
+
+    <div class="hero-right">
+        <canvas id="heroCanvas"></canvas>
+    </div>
+
+</section>
+    
+    <div id="imgModal" class="img-modal">
+  <span class="close-modal">&times;</span>
+  <img id="modalImage">
+</div>
+  <div class="theme-toggle" onclick="toggleTheme()" id="themeToggle">
+    <i class="fas fa-moon"></i>
+  </div>
+  <div class="portfolio-wrapper">
+
+    <header class="profile-card">
+      <div class="profile-left">
+        <img id="profilePic" src="src/assets/profile.jpg" alt="Janjan F. Dayta" class="profile-img"
+     onerror="this.src='https://via.placeholder.com/150'">
+        <div class="profile-info">
+          <h1>Janjan F. Dayta <i class="fas fa-check-circle verified-badge" title="Verified Portfolio"></i></h1>
+          <div class="profile-location"><i class="fas fa-map-marker-alt"></i> Bulusan, Sorsogon</div>
+          <div class="typing-text">
+  <span id="typing"></span>
+</div>
+        </div>
+      </div>
+
+      <div class="profile-actions">
+        <a href="mailto:janjandayta300@gmail.com?subject=Portfolio%20Inquiry&body=Hi,%20I%20saw%20your%20portfolio%20and%20I%20would%20like%20to%20connect." 
+    class="btn btn-primary">
+    <i class="fas fa-envelope"></i> Email Me
+  </a>
+
+ 
+  
+      
+      </div>
+    </header>
+
+    <main class="dashboard-grid">
+      
+      <div class="column">
+        
+        <section class="card">
+          <h2 class="card-title"><i class="fas fa-user"></i> Profile Overview</h2>
+          <div class="about-text">
+            <p>As a recent Information Technology graduate, I gained valuable experience during my internship in the Accounting Department, where I assisted with data encoding, document management, and administrative tasks. This experience helped me develop accuracy, organization, and attention to detail in handling records and reports.</p>
+            <p>I am eager to start my professional career, apply what I have learned, and continue developing my skills. I am willing to learn, adaptable to new challenges, and committed to contributing positively to any team and workplace..</p>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title"><i class="fas fa-handholding-heart"></i> Core Professional Services</h2>
+          <div class="services-grid">
+
+  <div class="service-chip" 
+       data-title="Frontend Web Dev (HTML/CSS/JAVASCRIPT)" 
+       data-desc="I design and develop responsive and structured web interfaces using HTML, CSS, and JavaScript, focusing on clean layout hierarchy, usability, and mobile-friendly design. My approach ensures that every webpage is visually consistent, accessible, and optimized for different screen sizes. I apply modern styling techniques to create simple yet professional user experiences that align with current web standards.">
+    <i class="fab fa-html5"></i> Frontend Web Dev (HTML/CSS/JAVASCRIPT)
+  </div>
+
+  <div class="service-chip" 
+       data-title="Document Processing" 
+       data-desc="I handle the creation, editing, and formatting of documents with precision and consistency using tools like Microsoft Word and Google Docs. This includes structuring content properly, applying professional formatting standards, and ensuring clarity and readability. My goal is to produce well-organized documents suitable for academic, corporate, and administrative use.">
+    <i class="fas fa-file-alt"></i> Document Processing
+  </div>
+
+  <div class="service-chip" 
+       data-title="File & Record Organization" 
+       data-desc="I specialize in organizing digital files and records in a systematic and efficient structure that improves accessibility and workflow management. This includes proper naming conventions, folder structuring, and categorization of data. My focus is to ensure that information is easy to locate, secure, and logically arranged for long-term use.">
+      <i class="fas fa-file-alt"></i> File & Record Organization      
+      </div>
+
+  <div class="service-chip" 
+       data-title="Report & Document Formatting" 
+       data-desc="I create professionally formatted reports that follow proper structure, spacing, and visual consistency. This includes aligning content for clarity, improving readability, and ensuring that documents meet formal presentation standards. I aim to transform raw or unstructured information into clean, professional, and presentable reports.">
+    <i class="fas fa-align-left"></i> Report & Document Formatting
+  </div>
+
+  <div class="service-chip" 
+       data-title="Data Entry" 
+       data-desc="I provide accurate and efficient data entry services by encoding, verifying, and organizing information into spreadsheets or systems. Attention to detail is a key priority to minimize errors and maintain data integrity. I ensure that all entries are consistent, complete, and properly structured for easy analysis or reporting.">
+    <i class="fas fa-keyboard"></i> Data Entry
+  </div>
+
+  <div class="service-chip" 
+       data-title="Computer Literacy" 
+       data-desc="I am proficient in using essential computer tools, including Microsoft Office, Google Workspace, and general productivity software. This includes handling files, managing documents, creating presentations, and navigating digital systems efficiently. My skillset supports both technical and administrative workflows in a professional environment.">
+    <i class="fas fa-desktop"></i> Computer Literacy
+  </div>
+
+  <div class="service-chip" 
+       data-title="Excel Data Management" 
+       data-desc="I use Microsoft Excel to organize, analyze, and manage data through formulas, tables, and structured formatting. My work focuses on turning raw datasets into meaningful and well-organized outputs. This includes basic data analysis, sorting, filtering, and maintaining clean spreadsheet structures for reporting purposes.">
+    <i class="fas fa-table"></i> Excel Data Management
+  </div>
+
+  <div class="service-chip" 
+       data-title="Canva Layout Creation" 
+       data-desc="I design simple and visually appealing layouts using Canva for presentations, documents, and basic graphic needs. My focus is on clean composition, proper alignment, and professional visual balance. I ensure that designs are suitable for academic, business, or social media use while maintaining clarity and aesthetic quality.">
+    <i class="fas fa-paint-brush"></i> Canva Layout Creation
+  </div>
+
+  <div class="service-chip" 
+       data-title="Email Management" 
+       data-desc="I manage email communication efficiently by organizing inboxes, prioritizing messages, and ensuring professional correspondence. This includes sorting important emails, responding appropriately, and maintaining a structured communication flow. My goal is to help maintain clarity, responsiveness, and professionalism in digital communication.">
+    <i class="fas fa-envelope-open-text"></i> Email Management
+  </div>
+
+  <div class="service-chip" 
+       data-title="Administrative Support" 
+       data-desc="I provide general administrative assistance such as scheduling, documentation, coordination, and office task support. My work focuses on improving workflow efficiency, maintaining organized records, and assisting teams in day-to-day operations. I aim to support smooth and structured office processes through reliable and detail-oriented assistance.">
+    <i class="fas fa-user-cog"></i> Administrative Support
+  </div>
+
+</div>
+
+
+
+        </section>
+
+        <section class="card">
+          <h2 class="card-title"><i class="fas fa-project-diagram"></i> Systems Development</h2>
+          <div class="projects-grid">
+            
+          <div class="project-item project-clickable"
+     style="grid-column: span 2;"
+     onclick="openRestaurantProject()">
+
+              <div>
+                <div class="project-name"><i class="fas fa-utensils"></i> Restaurant Management Application with AI-Based Recommendation</div>
+                <div class="project-desc"><b>Target Client: Kitchen One Bulan.</b> A comprehensive system finalized to digitize ordering operations, live stock adjustments, and order delivery updates. Integrated a logic rule engine predicting food preferences using historical transactions.</div>
+              </div>
+              <span class="project-link">Technical Writer / Project Documentation Specialist <i class="fas fa-check"></i></span>
+            </div>
+
+
+<div class="project-item project-clickable"
+     style="grid-column: span 2;"
+     onclick="openUrbanMindProject()">
+
+  <div>
+    <div class="project-name">
+      <i class="fas fa-shirt"></i> UrbanMind – Premium Fashion E-Commerce
+    </div>
+
+    <div class="project-desc">
+      A modern and visually engaging fashion e-commerce website inspired by leading brands such as Nike and Adidas. 
+      Features premium UI, smooth animations, responsive layouts, and interactive product showcases.
+    </div>
+  </div>
+
+  <span class="project-link">
+    🚀 View Live Project <i class="fas fa-external-link-alt"></i>
+  </span>
+
+</div>
+
+
+            <div class="project-item" style="grid-column: span 2;">
+              <div>
+                <div class="project-name">DATAOSX Smart Code Breaker</div>
+                <div class="project-desc">An interactive deployment showcasing custom search evaluation logic parameters and state-tracking rules.</div>
+              </div>
+              <a href="https://code-quest-steel-chi.vercel.app/" target="_blank" class="project-link">Live Game Deployment <i class="fas fa-external-link-alt"></i></a>
+            </div>
+            
+          </div>
+          
+        </section>
+
+
+
+   
+
+<button class="premium-btn" onclick="openHighlightsModal()">
+    <span>
+        <i class="fas fa-award"></i>
+        Explore Career Highlights
+    </span>
+
+    <i class="fas fa-arrow-right"></i>
+</button>
+
+    <!-- SOCIAL LINKS -->
+<section class="card">
+  <h2 class="card-title">
+    <i class="fas fa-link"></i> Social Links
+  </h2>
+
+  <div class="social-grid">
+
+    <button class="social-chip" onclick="openSocialMenu()">
+      <i class="fas fa-share-alt"></i>
+      Open Social Hub
+    </button>
+
+  </div>
+</section>
+
+
+
+<!-- CAREER HIGHLIGHTS MODAL -->
+<div class="social-overlay" id="highlightsOverlay">
+
+  <div class="social-modal">
+
+    <button class="social-close" onclick="closeHighlightsModal()">
+      <i class="fas fa-times"></i>
+    </button>
+
+    <h3>
+      <i class="fas fa-trophy"></i>
+      Career Highlights
+    </h3>
+
+    <!-- BSIT -->
+
+<div class="highlight-card active">
+
+    <div class="highlight-header">
+
+        <div class="highlight-title">
+            <i class="fas fa-graduation-cap"></i>
+            <span>BS Information Technology Graduate</span>
+        </div>
+
+        <i class="fas fa-chevron-down"></i>
+
+    </div>
+
+    <div class="highlight-content">
+
+        <p>
+            Graduated from Sorsogon State University with a Bachelor of
+            Science in Information Technology. Developed foundational and
+            practical skills in software development, database management,
+            information systems, web technologies, and technical
+            documentation through academic coursework and project-based
+            learning.
+        </p>
+
+        <h4> View Proof</h4>
+
+        <div class="proof-gallery">
+
+    <img src="src/assets/images_diploma.jpg"
+         alt="Diploma"
+         onclick="openImage(this.src)">
+
+    <img src="src/assets/images_graduation-portrait.jpg"
+         alt="Portrait"
+         onclick="openImage(this.src)">
+
+    <img src="src/assets/images_graduation.jpg"
+         alt="Graduation"
+         onclick="openImage(this.src)">
+
+</div>
+
+    </div>
+
+</div>
+
+<!-- INTERNSHIP -->
+
+<div class="highlight-card">
+
+    <div class="highlight-header">
+
+        <div class="highlight-title">
+            <i class="fas fa-briefcase"></i>
+            <span>486-Hour Internship Experience</span>
+        </div>
+
+        <i class="fas fa-chevron-down"></i>
+
+    </div>
+
+    <div class="highlight-content">
+
+        <p>
+            Successfully completed a 486-hour internship at Pitakamo IT
+            Solutions and Marketing Corp. under the Accounting Department.
+            Assisted in data encoding, records management, Microsoft Excel
+            reporting, document organization, and administrative support
+            while maintaining accuracy and professionalism.
+        </p>
+
+        <h4> Internship Documentation</h4>
+
+        <div class="proof-gallery">
+
+    <img src="src/assets/images_ojt1.jpg"
+         alt="OJT"
+         onclick="openImage(this.src)">
+
+    <img src="src/assets/images_ojt2.jpg"
+         alt="Activities"
+         onclick="openImage(this.src)">
+
+    <img src="src/assets/images_ojt-certificate.jpg"
+         alt="Certificate"
+         onclick="openImage(this.src)">
+
+</div>
+
+    </div>
+
+</div>
+
+<!-- DEAN'S LISTER -->
+
+<div class="highlight-card">
+
+    <div class="highlight-header">
+
+        <div class="highlight-title">
+            <i class="fas fa-medal"></i>
+            <span>Dean's Lister (3 Academic Semesters)</span>
+        </div>
+
+        <i class="fas fa-chevron-down"></i>
+
+    </div>
+
+    <div class="highlight-content">
+
+        <p>
+            Recognized as a Dean's Lister for three academic semesters in
+            acknowledgment of consistent academic excellence, dedication to
+            learning, and strong scholastic performance throughout the
+            Information Technology program.
+        </p>
+
+    </div>
+
+</div>
+
+<!-- CISCO DATA ANALYTICS -->
+
+<div class="highlight-card">
+
+    <div class="highlight-header">
+
+        <div class="highlight-title">
+            <i class="fas fa-chart-line"></i>
+            <span>Cisco Data Analytics Essentials</span>
+        </div>
+
+        <i class="fas fa-chevron-down"></i>
+
+    </div>
+
+    <div class="highlight-content">
+
+        <p>
+            Completed Cisco Data Analytics Essentials certification,
+            gaining knowledge in data collection, analysis,
+            visualization, interpretation, and data-driven
+            decision-making.
+        </p>
+
+
+    </div>
+
+</div>
+
+<!-- CISCO DIGITAL AWARENESS -->
+
+<div class="highlight-card">
+
+    <div class="highlight-header">
+
+        <div class="highlight-title">
+            <i class="fas fa-globe"></i>
+            <span>Cisco Digital Awareness</span>
+        </div>
+
+        <i class="fas fa-chevron-down"></i>
+
+    </div>
+
+    <div class="highlight-content">
+
+        <p>
+            Successfully completed Cisco Digital Awareness training focused
+            on digital literacy, cybersecurity awareness, online safety,
+            responsible technology usage, and best practices for navigating
+            today's digital environment.
+        </p>
+
+    
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+</div>
+
+<!-- SOCIAL MODAL -->
+<div class="social-overlay" id="socialOverlay">
+
+  <div class="social-modal">
+
+    <h3>
+      <i class="fas fa-globe"></i>
+      Connect With Me
+    </h3>
+
+    <div class="social-list">
+
+      <a href="https://www.linkedin.com/in/jan-jan-dayta"
+         target="_blank"
+         class="social-item linkedin">
+        <i class="fab fa-linkedin"></i>
+        LinkedIn
+      </a>
+
+      <a href="https://www.instagram.com/_jjandata/"
+         target="_blank"
+         class="social-item instagram">
+        <i class="fab fa-instagram"></i>
+        Instagram
+      </a>
+
+      <a href="https://facebook.com/France Janjan"
+         target="_blank"
+         class="social-item facebook">
+        <i class="fab fa-facebook"></i>
+        Facebook
+      </a>
+
+      <a href="https://github.com/datanoacxs"
+         target="_blank"
+         class="social-item github">
+        <i class="fab fa-github"></i>
+        GitHub
+      </a>
+
+      <a href="https://jobseeker.kalibrr.com/candidate/profile"
+         target="_blank"
+         class="social-item kalibrr">
+        <i class="fas fa-bolt"></i>
+        Kalibrr
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+
+      </div>
+
+      <div class="column">
+        
+        <section class="card">
+          <h2 class="card-title"><i class="fas fa-briefcase"></i> Practical Experience</h2>
+          <div class="timeline">
+            
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">January - April 2026</div>
+              <div class="timeline-role">On-the-Job Trainee (Accounting Department)</div>
+              <div class="timeline-org">Pitakamo IT Solutions And Marketing Corp.</div>
+              <ul class="timeline-details">
+                <li>Recorded and maintained CRJ, GJ, and CDJ transactions with high precision.</li>
+                <li>Encoded and verified critical financial data sheets (OR numbers, payees, amounts).</li>
+                <li>Managed and organized high-volume digital records using Google Drive ecosystems.</li>
+                <li>Reviewed structural data discrepancies to ensure transaction accuracy.</li>
+                <li>Assisted in inventory checking procedures and management reporting.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2025 - 2026</div>
+              <div class="timeline-role">Technical Writer</div>
+              <div class="timeline-org">Kitchen One Bulan Capstone Systems Project</div>
+              <ul class="timeline-details">
+                <li>Assisted in defining strict operational requirements and objective charts.</li>
+                <li>Participated heavily in technical documentation drafting, systems writing, and testing.</li>
+                <li>Collaborated with design teams to map workflows and application logic paths.</li>
+              </ul>
+            </div>
+
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title"><i class="fas fa-graduation-cap"></i> Education</h2>
+          <div class="timeline">
+            
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2022 - 2026</div>
+              <div class="timeline-role">Bachelor of Science in Information Technology</div>
+              <div class="timeline-org">Sorsogon State University - Bulan Campus</div>
+              <ul class="timeline-details">
+                <li>Graduated: June 2026</li>
+                <li>Dean's Lister - 1st Semester, A.Y. 2025-2026</li>
+                <li>Dean's Lister - 1st Semester, A.Y. 2024-2025</li>
+                <li>Dean's Lister - 2nd Semester, A.Y. 2023-2024</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2016 - 2022</div>
+              <div class="timeline-role">High School Graduate</div>
+              <div class="timeline-org">San Roque National High School</div>
+            </div>
+
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="card-title"><i class="fas fa-file-invoice"></i> Completed Certifications</h2>
+          <div class="timeline" style="border-left: 1px dashed var(--border-color)">
+            
+            <div class="timeline-item">
+              <div class="timeline-dot" style="border-color: var(--success)"></div>
+              <div class="timeline-role">OJT Completion Certificate</div>
+              <div class="timeline-org">Pitakamo IT Solutions • 486 Hours Completed</div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot" style="border-color: var(--success)"></div>
+              <div class="timeline-role">Capstone Project Completion Certificate</div>
+              <div class="timeline-org">Sorsogon State University • System Development Track</div>
+            </div>
+
+<div class="timeline-item">
+              <div class="timeline-dot" style="border-color: var(--success)"></div>
+              <div class="timeline-role">Cisco Digital Awareness Certificate</div>
+              <div class="timeline-org">Cisco Networking Academy</div>
+            </div>
+
+<div class="timeline-item">
+              <div class="timeline-dot" style="border-color: var(--success)"></div>
+              <div class="timeline-role">Data Analytics Essential Course Certificate</div>
+              <div class="timeline-org">Cisco Networking Academy</div>
+            </div>
+
+<div class="timeline-item">
+              <div class="timeline-dot" style="border-color: var(--success)"></div>
+              <div class="timeline-role">Work Smarter in Excel</div>
+              <div class="timeline-org">Microsoft Partner Credential</div>
+            </div>
+
+          </div>
+        </section>
+
+     
+
+
+      </div>
+    </main>
+
+    
+    <section class="card">
+      <h2 class="card-title"><i class="fas fa-certificate"></i> Verified Certificate Gallery and Badge</h2>
+      <div class="gallery-container">
+
+        <div class="gallery-item">
+  <div class="gallery-img-container">
+    <img src="src/assets/cisco-cert.jpg" 
+         alt="Cisco Networking Basics Certificate" 
+         onerror="fixExtensionOrFallback(this)">
+  </div>
+
+  <div>
+    <p>Cisco Networking Basics</p>
+    <span>Cisco Networking Academy • October 12, 2024</span>
+  </div>
+</div>
+
+
+        <div class="gallery-item">
+  <div class="gallery-img-container">
+    <img src="src/assets/Digital-awareness-cert.png" 
+         alt="Cisco Digital Awareness Certificate" 
+         onerror="fixExtensionOrFallback(this)">
+  </div>
+
+  <div>
+    <p>Cisco Digital Awareness</p>
+    <span>Cisco Networking Academy • june 01, 2026</span>
+  </div>
+</div>
+
+
+        <div class="gallery-item">
+  <div class="gallery-img-container">
+    <img src="src/assets/data-analytics-cert.png" 
+         alt="Cisco Data Analytics Certificate" 
+         onerror="fixExtensionOrFallback(this)">
+  </div>
+
+  <div>
+    <p>Cisco Data Analytics</p>
+    <span>Cisco Networking Academy • May 27, 2026</span>
+  </div>
+</div>
+        
+        <div class="gallery-item">
+          <div class="gallery-img-container">
+            <img src="src/assets/cert-excel.png" alt="Work Smarter in Excel" onerror="fixExtensionOrFallback(this)">
+          </div>
+          <div>
+            <p>Work Smarter in Excel</p>
+            <span>Microsoft Partner Credential</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-img-container">
+            <img src="src/assets/cert-ojt.jpg" alt="OJT Completion Certificate" onerror="fixExtensionOrFallback(this)">
+          </div>
+          <div>
+            <p>OJT Completion Certificate</p>
+            <span>Pitakamo IT Solutions</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-img-container">
+            <img src="src/assets/cert-capstone.jpg" alt="Capstone Development Title" onerror="fixExtensionOrFallback(this)">
+          </div>
+          <div>
+            <p>Capstone Development Title</p>
+            <span>Sorsogon State University</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-img-container">
+            <img src="src/assets/cert-deans-1.png" alt="1st Semester, A.Y. 2025-2026" onerror="fixExtensionOrFallback(this)">
+          </div>
+          <div>
+            <p>1st Semester, A.Y. 2025-2026</p>
+            <span>SorSU Bulan Campus</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-img-container">
+            <img src="src/assets/cert-deans-2.jpg" alt="1st Semester, A.Y. 2024-2025" onerror="fixExtensionOrFallback(this)">
+          </div>
+          <div>
+            <p>1st Semester, A.Y. 2024-2025</p>
+            <span>SorSU Bulan Campus</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="gallery-img-container">
+            <img src="src/assets/cert-deans-3.jpg" alt="2nd Semester, A.Y. 2023-2024" onerror="fixExtensionOrFallback(this)">
+          </div>
+          <div>
+            <p>2nd Semester, A.Y. 2023-2024</p>
+            <span>SorSU Bulan Campus</span>
+          </div>
+        </div>
+
+        
+        <div class="gallery-item">
+  <div class="gallery-img-container">
+    <img src="src/assets/cert-outstanding-ojt.png"
+         alt="Outstanding On-the-Job Trainee Award"
+         onerror="fixExtensionOrFallback(this)">
+  </div>
+
+  <div>
+    <p>Outstanding On-the-Job Trainee</p>
+    <span>Sorsogon State University • June 2026</span>
+  </div>
+</div>
+
+      </div>
+      
+    </section>
+
+  </div>
+
+<div class="chat-pill" id="chatTrigger" onclick="toggleChatWindow()">
+  <i class="fas fa-comment-dots"></i>
+  <span>Chat with Janjan</span>
+</div>
+
+ <!-- MODERN CHAT BOX -->
+<div class="chat-window-panel" id="chatPanel">
+
+  <!-- HEADER -->
+  <div class="chat-panel-header">
+
+    <div class="chat-user-info">
+
+      <div class="chat-avatar-wrapper">
+<img 
+  src="src/assets/profile.jpg"
+  alt="Janjan"
+  class="chat-avatar"
+  onerror="this.onerror=null; this.src='https://via.placeholder.com/100';"
+>
+
+        <span class="online-dot"></span>
+      </div>
+
+      <div class="chat-user-text">
+        <h4>Chat with Janjan</h4>
+        <p>Online</p>
+      </div>
+
+    </div>
+
+    <button class="chat-close-btn" onclick="toggleChatWindow()">
+      <i class="fas fa-times"></i>
+    </button>
+
+  </div>
+
+  <!-- CHAT BODY -->
+  <div class="chat-box-display" id="chatDisplay">
+
+    <div class="chat-msg bot">
+      👋 Hi there! I'm Janjan AI Assistant.  
+      Ask me anything about my portfolio, projects, and experience.
+    </div>
+
+  </div>
+
+  <!-- TYPING -->
+  <div class="typing-area" id="typingArea" style="display:none;">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- INPUT -->
+  <div class="chat-input-row">
+
+    <input type="text"
+           id="chatInput"
+           class="chat-box-input"
+           placeholder="Type a message...">
+
+    <button class="chat-send-btn" onclick="sendChatMessage()">
+      <i class="fas fa-paper-plane"></i>
+    </button>
+
+  </div>
+
+</div>
+
+  <!-- SERVICE MODAL -->
+<div id="serviceModal" class="img-modal">
+  <div style="background: var(--card-bg); 
+              max-width: 500px; 
+              margin: auto; 
+              padding: 20px; 
+              border-radius: 12px;
+              position: relative;
+              top: 50%;
+              transform: translateY(-50%);">
+
+    <span class="close-modal close-btn" style="position:absolute; right:15px; top:10px; cursor:pointer;">&times;</span>
+
+    <h2 id="serviceTitle" style="color: var(--accent); margin-bottom: 10px;"></h2>
+    <p id="serviceDesc" style="color: var(--text-muted); line-height:1.6;"></p>
+
+  </div>
+</div>
+
+<footer class="executive-footer">
+
+  <div class="footer-divider">
+    <span></span>
+  </div>
+
+  <div class="footer-brand">
+
+    <p class="footer-role">
+      Information Technology Graduate • Administrative Support • Data Management
+    </p>
+
+
+
+    <p class="footer-message">
+      Dedicated to delivering organized, accurate, and reliable support through
+      technology, data management, and administrative excellence.
+    </p>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 Janjan F. Dayta. All Rights Reserved.</span>
+  </div>
+</footer>
+
+<div id="urbanMindModal" class="project-modal">
+  <div class="project-modal-content">
+
+    <!-- CLOSE BUTTON -->
+    <button class="close-project" onclick="closeUrbanMindProject()">
+      <i class="fas fa-times"></i>
+    </button>
+
+    <!-- HEADER -->
+    <div class="project-header">
+      <h1>UrbanMind</h1>
+      <p>Modern Fashion E-Commerce Frontend</p>
+
+     <a href="https://urbanmind-five.vercel.app/" 
+   target="_blank" 
+   class="live-preview-btn">
+  <span class="btn-content">
+    <i class="fas fa-rocket"></i>
+    <span>Live Demo</span>
+  </span>
+  <i class="fas fa-arrow-up-right-from-square btn-icon"></i>
+</a>
+
+    <!-- CONTENT GRID -->
+    <div class="project-grid">
+
+      <!-- LEFT SIDE -->
+      <div class="project-card">
+        <h3>📄 About the Project</h3>
+     <p class="project-desc">
+  A sleek and modern fashion e-commerce frontend concept designed to replicate the look and feel of premium brands like Nike and Adidas. This project focuses on delivering a high-end user interface and seamless user experience through clean layouts, smooth animations, and interactive product displays.
+
+Built as a frontend-only sample, it demonstrates strong attention to responsive design, ensuring optimal performance across desktop, tablet, and mobile devices. The interface also supports dark and light modes, enhancing usability and visual appeal for different user preferences.
+
+This project highlights skills in UI/UX design, layout structuring, and modern web development practices, serving as a concept prototype for a fully functional e-commerce platform.
+</p>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="side-info">
+
+        <!-- ROLE -->
+        <div class="project-card">
+          <h3>👨‍💻 My Role</h3>
+          <p>Frontend Developer & UI/UX Designer</p>
+        </div>
+
+        <!-- TECH STACK -->
+        <div class="project-card">
+          <h3>🛠 Technologies Used</h3>
+
+          <div class="tool-badges">
+
+            <span class="tech-pill html">
+              <i class="fab fa-html5"></i> HTML5
+            </span>
+
+            <span class="tech-pill css">
+              <i class="fab fa-css3-alt"></i> CSS3
+            </span>
+
+            <span class="tech-pill js">
+              <i class="fab fa-js"></i> JavaScript
+            </span>
+
+            <span class="tech-pill react">
+              <i class="fab fa-react"></i> React
+            </span>
+
+            <span class="tech-pill vite">
+              ⚡ Vite
+            </span>
+
+            <span class="tech-pill router">
+              🔀 React Router
+            </span>
+
+            <span class="tech-pill motion">
+              🎬 Framer Motion
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+  <script src="./js/script.js"></script>
+  </body>
+  </html>
