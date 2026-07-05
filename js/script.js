@@ -555,26 +555,6 @@ typeHero();
    ENTER PORTFOLIO
 ====================== */
 
-document
-.getElementById("enterPortfolio")
-.addEventListener("click",()=>{
-
- document.getElementById("heroIntro")
- .style.transform="translateX(-100%)";
-
- document.getElementById("heroIntro")
- .style.transition="1s ease";
-
-const hero = document.getElementById("heroIntro");
-
-document.getElementById("enterPortfolio").addEventListener("click", () => {
-
-  hero.classList.add("hidden");
-
-});
-
-});
-
 
 /* ======================
    THREE JS OBJECT
